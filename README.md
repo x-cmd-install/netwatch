@@ -33,27 +33,27 @@ Total: **142,927** lines of code across **268** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.0.0` (2026-11-19)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-12-02
 - **Assets in release**: 15
 
 ## Popularity
 
-- **Stars**: 3,906 · **Forks**: 186 · **Open issues**: 43 · **Contributors**: 11
+- **Stars**: 3,915 · **Forks**: 186 · **Open issues**: 44 · **Contributors**: 11
 
 ## Totals (cumulative)
 
-- **Releases**: 98 · **Merged PRs**: 149 · **Open PRs**: 4 · **Closed issues**: 41 · **Open issues**: 2 · **Commits**: 827
+- **Releases**: 98 · **Merged PRs**: 153 · **Open PRs**: 1 · **Closed issues**: 41 · **Open issues**: 3 · **Commits**: 831
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 6 | 31 | 4 | 2 | 1 | 37 |
-| last60d | 2026-10-02 | 13 | 127 | 4 | 6 | 2 | 162 |
-| 90d | 2026-09-02 | 29 | 132 | 4 | 10 | 2 | 433 |
-| last180d | 2026-06-04 | 44 | 136 | 4 | 14 | 2 | 496 |
-| 360d | 2025-12-06 | 98 | 149 | 4 | 41 | 2 | 763 |
-| last720d | 2024-12-11 | 98 | 149 | 4 | 41 | 2 | 827 |
+| 30d | 2026-11-02 | 6 | 35 | 1 | 2 | 2 | 41 |
+| last60d | 2026-10-03 | 13 | 129 | 1 | 5 | 3 | 166 |
+| 90d | 2026-09-03 | 29 | 136 | 1 | 10 | 3 | 437 |
+| last180d | 2026-06-05 | 44 | 140 | 1 | 14 | 3 | 500 |
+| 360d | 2025-12-07 | 98 | 153 | 1 | 41 | 3 | 767 |
+| last720d | 2024-12-12 | 98 | 153 | 1 | 41 | 3 | 831 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for netwatch lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:24:47Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:40:37Z._
