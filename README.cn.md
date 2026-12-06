@@ -14,11 +14,11 @@ x install netwatch
 
 ## 代码洞察
 
-合计: **143,159** 行代码（覆盖前 5 种语言、共 **269** 个文件）。
+合计: **143,240** 行代码（覆盖前 5 种语言、共 **270** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 133,473 | 6,986 | 9,542 | 202 |
+| Rust | 133,552 | 6,990 | 9,555 | 203 |
 | Json | 2,927 | 0 | 0 | 30 |
 | Python | 2,806 | 238 | 356 | 12 |
 | Html | 2,285 | 35 | 42 | 4 |
@@ -32,48 +32,48 @@ x install netwatch
 
 ## 发布
 
-- **最新版本**: `v1.0.0` (2026-11-19)
-- **最近提交**: 2026-12-04
+- **最新版本**: `v1.0.2` (2026-12-05)
+- **最近提交**: 2026-12-05
 - **Release 含资产**: 15 个
 
 ## 流行度
 
-- **Star**: 3,924 · **Fork**: 188 · **开放 issue**: 44 · **贡献者**: 11
+- **Star**: 3,934 · **Fork**: 188 · **开放 issue**: 44 · **贡献者**: 11
 
 ## 累计统计
 
-- **发布数**: 98 · **已合并 PR**: 154 · **开放 PR**: 2 · **已关闭 issue**: 42 · **开放 issue**: 2 · **提交数**: 833
+- **发布数**: 99 · **已合并 PR**: 161 · **开放 PR**: 0 · **已关闭 issue**: 43 · **开放 issue**: 1 · **提交数**: 849
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 5 | 35 | 2 | 3 | 1 | 42 |
-| last60d | 2026-10-06 | 10 | 129 | 2 | 6 | 2 | 167 |
-| 90d | 2026-09-06 | 28 | 137 | 2 | 11 | 2 | 438 |
-| last180d | 2026-06-08 | 43 | 141 | 2 | 15 | 2 | 501 |
-| 360d | 2025-12-10 | 98 | 154 | 2 | 42 | 2 | 768 |
-| last720d | 2024-12-15 | 98 | 154 | 2 | 42 | 2 | 833 |
+| 30d | 2026-11-06 | 6 | 41 | 0 | 4 | 0 | 34 |
+| last60d | 2026-10-07 | 11 | 136 | 0 | 7 | 1 | 177 |
+| 90d | 2026-09-07 | 29 | 144 | 0 | 12 | 1 | 436 |
+| last180d | 2026-06-09 | 42 | 148 | 0 | 16 | 1 | 504 |
+| 360d | 2025-12-11 | 99 | 161 | 0 | 43 | 1 | 778 |
+| last720d | 2024-12-16 | 99 | 161 | 0 | 43 | 1 | 849 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [netwatch-1.0.0-1.aarch64.rpm](https://github.com/matthart1983/netwatch/releases/download/v1.0.0/netwatch-1.0.0-1.aarch64.rpm) | 4.7 MiB | `runtime/rpm/aarch64` |
-| [netwatch-1.0.0-1.x86_64.rpm](https://github.com/matthart1983/netwatch/releases/download/v1.0.0/netwatch-1.0.0-1.x86_64.rpm) | 5.0 MiB | `runtime/rpm/x86_64` |
-| [netwatch-1.0.0.cdx.json](https://github.com/matthart1983/netwatch/releases/download/v1.0.0/netwatch-1.0.0.cdx.json) | 330.6 KiB | `other` |
-| [netwatch-freebsd-x86_64.tar.gz](https://github.com/matthart1983/netwatch/releases/download/v1.0.0/netwatch-freebsd-x86_64.tar.gz) | 6.3 MiB | `native/linux/x64` |
-| [netwatch-linux-aarch64-static.tar.gz](https://github.com/matthart1983/netwatch/releases/download/v1.0.0/netwatch-linux-aarch64-static.tar.gz) | 5.8 MiB | `native/linux/arm64` |
-| [netwatch-linux-aarch64.tar.gz](https://github.com/matthart1983/netwatch/releases/download/v1.0.0/netwatch-linux-aarch64.tar.gz) | 5.8 MiB | `native/linux/arm64` |
-| [netwatch-linux-armv5te.tar.gz](https://github.com/matthart1983/netwatch/releases/download/v1.0.0/netwatch-linux-armv5te.tar.gz) | 6.8 MiB | `native/linux/arm` |
-| [netwatch-linux-x86_64-static.tar.gz](https://github.com/matthart1983/netwatch/releases/download/v1.0.0/netwatch-linux-x86_64-static.tar.gz) | 6.2 MiB | `native/linux/x64` |
-| [netwatch-linux-x86_64.tar.gz](https://github.com/matthart1983/netwatch/releases/download/v1.0.0/netwatch-linux-x86_64.tar.gz) | 6.2 MiB | `native/linux/x64` |
-| [netwatch-macos-aarch64.tar.gz](https://github.com/matthart1983/netwatch/releases/download/v1.0.0/netwatch-macos-aarch64.tar.gz) | 5.8 MiB | `native/darwin/arm64` |
-| [netwatch-macos-x86_64.tar.gz](https://github.com/matthart1983/netwatch/releases/download/v1.0.0/netwatch-macos-x86_64.tar.gz) | 6.1 MiB | `native/darwin/x64` |
-| [netwatch-windows-x86_64.exe.zip](https://github.com/matthart1983/netwatch/releases/download/v1.0.0/netwatch-windows-x86_64.exe.zip) | 5.9 MiB | `native/win/x64` |
-| [netwatch_1.0.0-1_amd64.deb](https://github.com/matthart1983/netwatch/releases/download/v1.0.0/netwatch_1.0.0-1_amd64.deb) | 4.6 MiB | `runtime/deb/amd64` |
-| [netwatch_1.0.0-1_arm64.deb](https://github.com/matthart1983/netwatch/releases/download/v1.0.0/netwatch_1.0.0-1_arm64.deb) | 4.0 MiB | `runtime/deb/arm64` |
-| [SHA256SUMS](https://github.com/matthart1983/netwatch/releases/download/v1.0.0/SHA256SUMS) | 1.2 KiB | `other` |
+| [netwatch-1.0.2-1.aarch64.rpm](https://github.com/matthart1983/netwatch/releases/download/v1.0.2/netwatch-1.0.2-1.aarch64.rpm) | 4.8 MiB | `runtime/rpm/aarch64` |
+| [netwatch-1.0.2-1.x86_64.rpm](https://github.com/matthart1983/netwatch/releases/download/v1.0.2/netwatch-1.0.2-1.x86_64.rpm) | 5.1 MiB | `runtime/rpm/x86_64` |
+| [netwatch-1.0.2.cdx.json](https://github.com/matthart1983/netwatch/releases/download/v1.0.2/netwatch-1.0.2.cdx.json) | 383.3 KiB | `other` |
+| [netwatch-freebsd-x86_64.tar.gz](https://github.com/matthart1983/netwatch/releases/download/v1.0.2/netwatch-freebsd-x86_64.tar.gz) | 6.4 MiB | `native/linux/x64` |
+| [netwatch-linux-aarch64-static.tar.gz](https://github.com/matthart1983/netwatch/releases/download/v1.0.2/netwatch-linux-aarch64-static.tar.gz) | 6.0 MiB | `native/linux/arm64` |
+| [netwatch-linux-aarch64.tar.gz](https://github.com/matthart1983/netwatch/releases/download/v1.0.2/netwatch-linux-aarch64.tar.gz) | 6.0 MiB | `native/linux/arm64` |
+| [netwatch-linux-armv5te.tar.gz](https://github.com/matthart1983/netwatch/releases/download/v1.0.2/netwatch-linux-armv5te.tar.gz) | 7.0 MiB | `native/linux/arm` |
+| [netwatch-linux-x86_64-static.tar.gz](https://github.com/matthart1983/netwatch/releases/download/v1.0.2/netwatch-linux-x86_64-static.tar.gz) | 6.4 MiB | `native/linux/x64` |
+| [netwatch-linux-x86_64.tar.gz](https://github.com/matthart1983/netwatch/releases/download/v1.0.2/netwatch-linux-x86_64.tar.gz) | 6.4 MiB | `native/linux/x64` |
+| [netwatch-macos-aarch64.tar.gz](https://github.com/matthart1983/netwatch/releases/download/v1.0.2/netwatch-macos-aarch64.tar.gz) | 6.0 MiB | `native/darwin/arm64` |
+| [netwatch-macos-x86_64.tar.gz](https://github.com/matthart1983/netwatch/releases/download/v1.0.2/netwatch-macos-x86_64.tar.gz) | 6.3 MiB | `native/darwin/x64` |
+| [netwatch-windows-x86_64.exe.zip](https://github.com/matthart1983/netwatch/releases/download/v1.0.2/netwatch-windows-x86_64.exe.zip) | 6.1 MiB | `native/win/x64` |
+| [netwatch_1.0.2-1_amd64.deb](https://github.com/matthart1983/netwatch/releases/download/v1.0.2/netwatch_1.0.2-1_amd64.deb) | 4.7 MiB | `runtime/deb/amd64` |
+| [netwatch_1.0.2-1_arm64.deb](https://github.com/matthart1983/netwatch/releases/download/v1.0.2/netwatch_1.0.2-1_arm64.deb) | 4.2 MiB | `runtime/deb/arm64` |
+| [SHA256SUMS](https://github.com/matthart1983/netwatch/releases/download/v1.0.2/SHA256SUMS) | 1.2 KiB | `other` |
 
 ## 改进这些数据
 
@@ -84,4 +84,4 @@ netwatch 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261205.yml` · 2026-12-05T08:40:04Z._
+_数据快照: `data/card/261206.yml` · 2026-12-06T09:15:13Z._
