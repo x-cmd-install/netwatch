@@ -38,22 +38,22 @@ Total: **143,240** lines of code across **270** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,934 · **Forks**: 188 · **Open issues**: 44 · **Contributors**: 11
+- **Stars**: 4,085 · **Forks**: 204 · **Open issues**: 46 · **Contributors**: 11
 
 ## Totals (cumulative)
 
-- **Releases**: 99 · **Merged PRs**: 161 · **Open PRs**: 0 · **Closed issues**: 43 · **Open issues**: 1 · **Commits**: 849
+- **Releases**: 99 · **Merged PRs**: 161 · **Open PRs**: 1 · **Closed issues**: 43 · **Open issues**: 3 · **Commits**: 849
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 6 | 41 | 0 | 4 | 0 | 34 |
-| last60d | 2026-10-07 | 11 | 136 | 0 | 7 | 1 | 177 |
-| 90d | 2026-09-07 | 29 | 144 | 0 | 12 | 1 | 436 |
-| last180d | 2026-06-09 | 42 | 148 | 0 | 16 | 1 | 504 |
-| 360d | 2025-12-11 | 99 | 161 | 0 | 43 | 1 | 778 |
-| last720d | 2024-12-16 | 99 | 161 | 0 | 43 | 1 | 849 |
+| 30d | 2026-11-07 | 6 | 28 | 1 | 3 | 2 | 34 |
+| last60d | 2026-10-08 | 11 | 136 | 1 | 7 | 3 | 177 |
+| 90d | 2026-09-08 | 27 | 144 | 1 | 11 | 3 | 436 |
+| last180d | 2026-06-10 | 42 | 148 | 1 | 16 | 3 | 504 |
+| 360d | 2025-12-12 | 99 | 161 | 1 | 43 | 3 | 778 |
+| last720d | 2024-12-17 | 99 | 161 | 1 | 43 | 3 | 849 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for netwatch lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T09:15:12Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T09:20:34Z._
