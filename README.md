@@ -38,7 +38,7 @@ Total: **143,402** lines of code across **271** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,614 · **Forks**: 228 · **Open issues**: 48 · **Contributors**: 11
+- **Stars**: 4,619 · **Forks**: 228 · **Open issues**: 48 · **Contributors**: 11
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **143,402** lines of code across **271** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 2 | 17 | 4 | 1 | 4 | 21 |
-| last60d | 2026-10-19 | 10 | 117 | 4 | 4 | 5 | 158 |
-| 90d | 2026-09-19 | 21 | 143 | 4 | 10 | 5 | 394 |
-| last180d | 2026-06-21 | 40 | 149 | 4 | 16 | 5 | 506 |
-| 360d | 2025-12-23 | 99 | 163 | 4 | 43 | 5 | 781 |
-| last720d | 2024-12-28 | 99 | 163 | 4 | 43 | 5 | 854 |
+| 30d | 2026-11-19 | 2 | 17 | 4 | 1 | 4 | 21 |
+| last60d | 2026-10-20 | 10 | 116 | 4 | 4 | 5 | 158 |
+| 90d | 2026-09-20 | 20 | 143 | 4 | 9 | 5 | 394 |
+| last180d | 2026-06-22 | 40 | 149 | 4 | 16 | 5 | 506 |
+| 360d | 2025-12-24 | 99 | 163 | 4 | 43 | 5 | 781 |
+| last720d | 2024-12-29 | 99 | 163 | 4 | 43 | 5 | 854 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for netwatch lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:25:38Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:58:56Z._
