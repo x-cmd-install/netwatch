@@ -27,33 +27,33 @@ Total: **143,402** lines of code across **271** files in the top 5 languages.
 ## Source
 
 - **Upstream**: <https://github.com/matthart1983/netwatch>
-- **Homepage**: <https://netwatchlabs.com>
+- **Homepage**: <https://www.netwatchlabs.com>
 - **License**: MIT
 
 ## Release
 
 - **Latest**: `v1.0.2` (2026-12-05)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-23
 - **Assets in release**: 15
 
 ## Popularity
 
-- **Stars**: 4,651 · **Forks**: 234 · **Open issues**: 48 · **Contributors**: 10
+- **Stars**: 4,681 · **Forks**: 235 · **Open issues**: 48 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 99 · **Merged PRs**: 162 · **Open PRs**: 4 · **Closed issues**: 43 · **Open issues**: 5 · **Commits**: 854
+- **Releases**: 99 · **Merged PRs**: 165 · **Open PRs**: 4 · **Closed issues**: 43 · **Open issues**: 5 · **Commits**: 860
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 14 | 4 | 1 | 4 | 19 |
-| last60d | 2026-10-23 | 9 | 107 | 4 | 4 | 5 | 93 |
-| 90d | 2026-09-23 | 17 | 142 | 4 | 8 | 5 | 319 |
-| last180d | 2026-06-25 | 40 | 148 | 4 | 16 | 5 | 504 |
-| 360d | 2025-12-27 | 99 | 162 | 4 | 43 | 5 | 781 |
-| last720d | 2025-01-01 | 99 | 162 | 4 | 43 | 5 | 854 |
+| 30d | 2026-11-23 | 1 | 17 | 4 | 1 | 4 | 22 |
+| last60d | 2026-10-24 | 9 | 91 | 4 | 4 | 5 | 95 |
+| 90d | 2026-09-24 | 17 | 145 | 4 | 8 | 5 | 321 |
+| last180d | 2026-06-26 | 40 | 151 | 4 | 16 | 5 | 506 |
+| 360d | 2025-12-28 | 99 | 165 | 4 | 43 | 5 | 783 |
+| last720d | 2025-01-02 | 99 | 165 | 4 | 43 | 5 | 860 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for netwatch lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:56:21Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:50:51Z._
