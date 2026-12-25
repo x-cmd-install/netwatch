@@ -14,15 +14,15 @@ x install netwatch
 
 ## Code insight
 
-Total: **149,926** lines of code across **279** files in the top 5 languages.
+Total: **150,101** lines of code across **279** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 140,233 | 6,918 | 9,880 | 212 |
+| Rust | 140,391 | 6,937 | 9,887 | 212 |
 | Json | 2,928 | 0 | 0 | 30 |
 | Python | 2,806 | 238 | 356 | 12 |
 | Html | 2,285 | 35 | 42 | 4 |
-| Sh | 823 | 415 | 143 | 21 |
+| Sh | 838 | 421 | 144 | 21 |
 
 ## Source
 
@@ -32,28 +32,28 @@ Total: **149,926** lines of code across **279** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.1.0-rc.2` (2026-12-05)
-- **Last commit**: 2026-12-24
+- **Latest**: `v1.1.0-rc.3` (2026-12-05)
+- **Last commit**: 2026-12-25
 - **Assets in release**: 15
 
 ## Popularity
 
-- **Stars**: 4,700 · **Forks**: 238 · **Open issues**: 48 · **Contributors**: 10
+- **Stars**: 4,716 · **Forks**: 238 · **Open issues**: 48 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 101 · **Merged PRs**: 167 · **Open PRs**: 3 · **Closed issues**: 43 · **Open issues**: 5 · **Commits**: 887
+- **Releases**: 102 · **Merged PRs**: 169 · **Open PRs**: 4 · **Closed issues**: 43 · **Open issues**: 5 · **Commits**: 897
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 3 | 19 | 3 | 1 | 4 | 47 |
-| last60d | 2026-10-25 | 11 | 90 | 3 | 4 | 5 | 120 |
-| 90d | 2026-09-25 | 19 | 147 | 3 | 8 | 5 | 346 |
-| last180d | 2026-06-27 | 42 | 153 | 3 | 16 | 5 | 531 |
-| 360d | 2025-12-29 | 100 | 167 | 3 | 43 | 5 | 808 |
-| last720d | 2025-01-03 | 100 | 167 | 3 | 43 | 5 | 887 |
+| 30d | 2026-11-25 | 4 | 21 | 4 | 1 | 4 | 55 |
+| last60d | 2026-10-26 | 11 | 80 | 4 | 4 | 5 | 128 |
+| 90d | 2026-09-26 | 20 | 149 | 4 | 8 | 5 | 354 |
+| last180d | 2026-06-28 | 42 | 155 | 4 | 15 | 5 | 539 |
+| 360d | 2025-12-30 | 100 | 169 | 4 | 43 | 5 | 816 |
+| last720d | 2025-01-04 | 100 | 169 | 4 | 43 | 5 | 897 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for netwatch lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:13:19Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:28:07Z._
