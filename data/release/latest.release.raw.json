@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 5208769,
       "digest": "sha256:4ed17750dac694e75aaaad9d018b8df367a13231355769b04eb0ca2370c5b82a",
-      "download_count": 36,
+      "download_count": 46,
       "created_at": "2026-12-25T10:28:45Z",
       "updated_at": "2026-12-25T10:28:46Z",
       "browser_download_url": "https://github.com/matthart1983/netwatch/releases/download/v1.1.0/netwatch-1.1.0-1.aarch64.rpm"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 5545913,
       "digest": "sha256:8c4cbe89e327d95b460bf614e1c866c50ba771e0a47efcdab17ec4e3f0a069d1",
-      "download_count": 35,
+      "download_count": 39,
       "created_at": "2026-12-25T10:28:45Z",
       "updated_at": "2026-12-25T10:28:46Z",
       "browser_download_url": "https://github.com/matthart1983/netwatch/releases/download/v1.1.0/netwatch-1.1.0-1.x86_64.rpm"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 392536,
       "digest": "sha256:f2bc937641df3951e36eb3f7c26617b557a27fec94fc071338e8c90970d761d9",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-12-25T10:28:45Z",
       "updated_at": "2026-12-25T10:28:46Z",
       "browser_download_url": "https://github.com/matthart1983/netwatch/releases/download/v1.1.0/netwatch-1.1.0.cdx.json"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 7049284,
       "digest": "sha256:5e003e4467733cf95af210ee13607717afe424c58f0ad71444643c88309ae519",
-      "download_count": 17,
+      "download_count": 27,
       "created_at": "2026-12-25T10:28:45Z",
       "updated_at": "2026-12-25T10:28:46Z",
       "browser_download_url": "https://github.com/matthart1983/netwatch/releases/download/v1.1.0/netwatch-freebsd-x86_64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 6478505,
       "digest": "sha256:cc6d18b46614e7cc7ca075906b104d141f453a1c9ab0f625c33f7bcb114423f5",
-      "download_count": 31,
+      "download_count": 36,
       "created_at": "2026-12-25T10:28:45Z",
       "updated_at": "2026-12-25T10:28:46Z",
       "browser_download_url": "https://github.com/matthart1983/netwatch/releases/download/v1.1.0/netwatch-linux-aarch64-static.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 6478564,
       "digest": "sha256:5568f45ba8893c86c03a5fcb9a8c110277d486032684df6eabbc59bc66e573d8",
-      "download_count": 33,
+      "download_count": 35,
       "created_at": "2026-12-25T10:28:45Z",
       "updated_at": "2026-12-25T10:28:55Z",
       "browser_download_url": "https://github.com/matthart1983/netwatch/releases/download/v1.1.0/netwatch-linux-aarch64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 7628351,
       "digest": "sha256:3763c7d359d6f026dd8a285e4e975a1c62ac11231bcca7c0c9d553dff926e55e",
-      "download_count": 16,
+      "download_count": 19,
       "created_at": "2026-12-25T10:28:45Z",
       "updated_at": "2026-12-25T10:28:46Z",
       "browser_download_url": "https://github.com/matthart1983/netwatch/releases/download/v1.1.0/netwatch-linux-armv5te.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 6930304,
       "digest": "sha256:486628a4ddf1a2e7e8c104c5ae91f2cceb99975d6aa95c205d54b2846af23b33",
-      "download_count": 86,
+      "download_count": 97,
       "created_at": "2026-12-25T10:28:45Z",
       "updated_at": "2026-12-25T10:28:46Z",
       "browser_download_url": "https://github.com/matthart1983/netwatch/releases/download/v1.1.0/netwatch-linux-x86_64-static.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 6930309,
       "digest": "sha256:5cd79eacdd26c96fbd585de2d08a4a90080d6df069f289e829c5717f8bb88aa6",
-      "download_count": 150,
+      "download_count": 159,
       "created_at": "2026-12-25T10:28:45Z",
       "updated_at": "2026-12-25T10:28:46Z",
       "browser_download_url": "https://github.com/matthart1983/netwatch/releases/download/v1.1.0/netwatch-linux-x86_64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 6534183,
       "digest": "sha256:1d7c4360293ab21b79d36c476ce97a6379e0c8511d05cc1ee8cab2a8c668e0e7",
-      "download_count": 57,
+      "download_count": 69,
       "created_at": "2026-12-25T10:28:45Z",
       "updated_at": "2026-12-25T10:28:56Z",
       "browser_download_url": "https://github.com/matthart1983/netwatch/releases/download/v1.1.0/netwatch-macos-aarch64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 6821909,
       "digest": "sha256:12cf54bb0c1f2e0dc5d4cb0a496e93a7446b2d386aac95f8a43ef2461dacd6ff",
-      "download_count": 30,
+      "download_count": 34,
       "created_at": "2026-12-25T10:28:45Z",
       "updated_at": "2026-12-25T10:28:46Z",
       "browser_download_url": "https://github.com/matthart1983/netwatch/releases/download/v1.1.0/netwatch-macos-x86_64.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 6610901,
       "digest": "sha256:ef91c868f2e12af69179b5b3f461a6caeecbdf85bfe51983d32117a139df9f42",
-      "download_count": 746,
+      "download_count": 925,
       "created_at": "2026-12-25T10:28:45Z",
       "updated_at": "2026-12-25T10:29:25Z",
       "browser_download_url": "https://github.com/matthart1983/netwatch/releases/download/v1.1.0/netwatch-windows-x86_64.exe.zip"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 5139428,
       "digest": "sha256:c356fd556e38415a8ed15ce8084a1b4cf25fdc3dc7544f815a32892f3432b4c3",
-      "download_count": 48,
+      "download_count": 54,
       "created_at": "2026-12-25T10:28:45Z",
       "updated_at": "2026-12-25T10:28:46Z",
       "browser_download_url": "https://github.com/matthart1983/netwatch/releases/download/v1.1.0/netwatch_1.1.0-1_amd64.deb"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 4520836,
       "digest": "sha256:9028141bec21f4168ca5ed078135811118bb8561262eb53e8d525b19d5132b07",
-      "download_count": 22,
+      "download_count": 25,
       "created_at": "2026-12-25T10:28:45Z",
       "updated_at": "2026-12-25T10:28:46Z",
       "browser_download_url": "https://github.com/matthart1983/netwatch/releases/download/v1.1.0/netwatch_1.1.0-1_arm64.deb"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 1253,
       "digest": "sha256:dff11c186d2e038fdb333910071bf9611f1faa4b75908e453b74a3416337245e",
-      "download_count": 91,
+      "download_count": 119,
       "created_at": "2026-12-25T10:28:45Z",
       "updated_at": "2026-12-25T10:28:45Z",
       "browser_download_url": "https://github.com/matthart1983/netwatch/releases/download/v1.1.0/SHA256SUMS"
